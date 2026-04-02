@@ -65,5 +65,18 @@ public class TrainConsistApp {
         System.out.println("Train formation (insertion order preserved):");
         System.out.println(formation);
 
+        // UC6 Bogie capacity mapping
+        HashMap<String,Integer> bogieCapacity = new HashMap<>();
+
+        bogieCapacity.put("Sleeper",72);
+        bogieCapacity.put("AC Chair",54);
+        bogieCapacity.put("First Class",24);
+
+        System.out.println("Bogie capacity details:");
+
+        for(Map.Entry<String,Integer> entry : bogieCapacity.entrySet()){
+            System.out.println(entry.getKey()+" -> "+entry.getValue());
+        }
+
     }
 }
