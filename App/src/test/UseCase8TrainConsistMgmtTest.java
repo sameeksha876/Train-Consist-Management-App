@@ -2,6 +2,7 @@ package test;
 
 import main.UseCase8TrainConsistMgmt;
 import main.Bogie;
+import main.InvalidCapacityException;
 
 import org.junit.jupiter.api.Test;
 import java.util.*;
@@ -11,7 +12,7 @@ import static org.junit.jupiter.api.Assertions.*;
 public class UseCase8TrainConsistMgmtTest {
 
     @Test
-    void testFilter_CapacityGreaterThanThreshold() {
+    void testFilter_CapacityGreaterThanThreshold() throws InvalidCapacityException{
 
         UseCase8TrainConsistMgmt obj = new UseCase8TrainConsistMgmt();
 
@@ -27,7 +28,7 @@ public class UseCase8TrainConsistMgmtTest {
     }
 
     @Test
-    void testFilter_NoBogiesMatching() {
+    void testFilter_NoBogiesMatching() throws InvalidCapacityException{
 
         UseCase8TrainConsistMgmt obj = new UseCase8TrainConsistMgmt();
 

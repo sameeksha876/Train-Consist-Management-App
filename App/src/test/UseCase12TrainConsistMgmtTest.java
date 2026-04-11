@@ -3,6 +3,7 @@ package test;
 import main.GoodsBogie;
 import main.UseCase12TrainConsistMgmt;
 import org.junit.jupiter.api.Test;
+import main.InvalidCapacityException;
 
 import java.util.*;
 
@@ -11,7 +12,7 @@ import static org.junit.jupiter.api.Assertions.*;
 public class UseCase12TrainConsistMgmtTest {
 
     @Test
-    void testSafety_AllBogiesValid() {
+    void testSafety_AllBogiesValid() throws InvalidCapacityException{
         UseCase12TrainConsistMgmt obj = new UseCase12TrainConsistMgmt();
 
         List<GoodsBogie> bogies = Arrays.asList(
@@ -23,7 +24,7 @@ public class UseCase12TrainConsistMgmtTest {
     }
 
     @Test
-    void testSafety_CylindricalWithInvalidCargo() {
+    void testSafety_CylindricalWithInvalidCargo() throws InvalidCapacityException{
         UseCase12TrainConsistMgmt obj = new UseCase12TrainConsistMgmt();
 
         List<GoodsBogie> bogies = Arrays.asList(
@@ -34,7 +35,7 @@ public class UseCase12TrainConsistMgmtTest {
     }
 
     @Test
-    void testSafety_NonCylindricalBogiesAllowed() {
+    void testSafety_NonCylindricalBogiesAllowed() throws InvalidCapacityException{
         UseCase12TrainConsistMgmt obj = new UseCase12TrainConsistMgmt();
 
         List<GoodsBogie> bogies = Arrays.asList(
@@ -46,7 +47,7 @@ public class UseCase12TrainConsistMgmtTest {
     }
 
     @Test
-    void testSafety_MixedBogiesWithViolation() {
+    void testSafety_MixedBogiesWithViolation() throws InvalidCapacityException{
         UseCase12TrainConsistMgmt obj = new UseCase12TrainConsistMgmt();
 
         List<GoodsBogie> bogies = Arrays.asList(
@@ -58,7 +59,7 @@ public class UseCase12TrainConsistMgmtTest {
     }
 
     @Test
-    void testSafety_EmptyBogieList() {
+    void testSafety_EmptyBogieList() throws InvalidCapacityException{
         UseCase12TrainConsistMgmt obj = new UseCase12TrainConsistMgmt();
 
         List<GoodsBogie> bogies = new ArrayList<>();

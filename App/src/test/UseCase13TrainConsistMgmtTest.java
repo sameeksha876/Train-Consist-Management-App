@@ -3,6 +3,7 @@ package test;
 import main.Bogie;
 import main.UseCase13TrainConsistMgmt;
 import org.junit.jupiter.api.Test;
+import main.InvalidCapacityException;
 
 import java.util.*;
 
@@ -11,7 +12,7 @@ import static org.junit.jupiter.api.Assertions.*;
 public class UseCase13TrainConsistMgmtTest {
 
     @Test
-    void testLoopFilteringLogic() {
+    void testLoopFilteringLogic() throws InvalidCapacityException{
         UseCase13TrainConsistMgmt obj = new UseCase13TrainConsistMgmt();
 
         List<Bogie> bogies = Arrays.asList(
@@ -23,7 +24,7 @@ public class UseCase13TrainConsistMgmtTest {
     }
 
     @Test
-    void testStreamFilteringLogic() {
+    void testStreamFilteringLogic() throws InvalidCapacityException{
         UseCase13TrainConsistMgmt obj = new UseCase13TrainConsistMgmt();
 
         List<Bogie> bogies = Arrays.asList(
@@ -35,7 +36,7 @@ public class UseCase13TrainConsistMgmtTest {
     }
 
     @Test
-    void testLoopAndStreamResultsMatch() {
+    void testLoopAndStreamResultsMatch() throws InvalidCapacityException{
         UseCase13TrainConsistMgmt obj = new UseCase13TrainConsistMgmt();
 
         List<Bogie> bogies = Arrays.asList(
@@ -51,7 +52,7 @@ public class UseCase13TrainConsistMgmtTest {
     }
 
     @Test
-    void testExecutionTimeMeasurement() {
+    void testExecutionTimeMeasurement() throws InvalidCapacityException{
         UseCase13TrainConsistMgmt obj = new UseCase13TrainConsistMgmt();
 
         List<Bogie> bogies = new ArrayList<>();
@@ -62,7 +63,7 @@ public class UseCase13TrainConsistMgmtTest {
     }
 
     @Test
-    void testLargeDatasetProcessing() {
+    void testLargeDatasetProcessing() throws InvalidCapacityException{
         UseCase13TrainConsistMgmt obj = new UseCase13TrainConsistMgmt();
 
         List<Bogie> bogies = new ArrayList<>();
