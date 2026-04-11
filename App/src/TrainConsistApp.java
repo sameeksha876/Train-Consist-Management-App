@@ -1,10 +1,11 @@
 import main.Bogie;
+import main.InvalidCapacityException;
 
 import java.util.*;
 
 public class TrainConsistApp {
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws InvalidCapacityException{
 
         System.out.println("=== Train Consist Management App ===");
 

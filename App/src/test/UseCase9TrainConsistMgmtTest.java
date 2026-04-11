@@ -3,6 +3,7 @@ package test;
 import main.Bogie;
 import main.UseCase9TrainConsistMgmt;
 import org.junit.jupiter.api.Test;
+import main.InvalidCapacityException;
 
 import java.util.*;
 
@@ -11,7 +12,7 @@ import static org.junit.jupiter.api.Assertions.*;
 public class UseCase9TrainConsistMgmtTest {
 
     @Test
-    void testGrouping_BogiesGroupedByType() {
+    void testGrouping_BogiesGroupedByType() throws InvalidCapacityException{
 
         UseCase9TrainConsistMgmt obj = new UseCase9TrainConsistMgmt();
 
@@ -27,7 +28,7 @@ public class UseCase9TrainConsistMgmtTest {
     }
 
     @Test
-    void testGrouping_EmptyBogieList() {
+    void testGrouping_EmptyBogieList() throws InvalidCapacityException{
 
         UseCase9TrainConsistMgmt obj = new UseCase9TrainConsistMgmt();
 
@@ -39,7 +40,7 @@ public class UseCase9TrainConsistMgmtTest {
     }
 
     @Test
-    void testGrouping_DifferentBogieTypes() {
+    void testGrouping_DifferentBogieTypes() throws InvalidCapacityException{
 
         UseCase9TrainConsistMgmt obj = new UseCase9TrainConsistMgmt();
 

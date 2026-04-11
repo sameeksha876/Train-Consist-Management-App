@@ -3,6 +3,7 @@ package test;
 import main.Bogie;
 import main.UseCase10TrainConsistMgmt;
 import org.junit.jupiter.api.Test;
+import main.InvalidCapacityException;
 
 import java.util.*;
 
@@ -11,7 +12,7 @@ import static org.junit.jupiter.api.Assertions.*;
 public class UseCase10TrainConsistMgmtTest {
 
     @Test
-    void testReduce_TotalSeatCalculation() {
+    void testReduce_TotalSeatCalculation() throws InvalidCapacityException{
 
         UseCase10TrainConsistMgmt obj = new UseCase10TrainConsistMgmt();
 
@@ -26,7 +27,7 @@ public class UseCase10TrainConsistMgmtTest {
     }
 
     @Test
-    void testReduce_EmptyBogieList() {
+    void testReduce_EmptyBogieList() throws InvalidCapacityException{
 
         UseCase10TrainConsistMgmt obj = new UseCase10TrainConsistMgmt();
 
@@ -38,7 +39,7 @@ public class UseCase10TrainConsistMgmtTest {
     }
 
     @Test
-    void testReduce_SingleBogieCapacity() {
+    void testReduce_SingleBogieCapacity() throws InvalidCapacityException{
 
         UseCase10TrainConsistMgmt obj = new UseCase10TrainConsistMgmt();
 
