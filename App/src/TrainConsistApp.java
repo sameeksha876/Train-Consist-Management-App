@@ -1,3 +1,5 @@
+import main.Bogie;
+
 import java.util.*;
 
 public class TrainConsistApp {
@@ -33,7 +35,7 @@ public class TrainConsistApp {
         bogieIDs.add("BG101"); // duplicate
         bogieIDs.add("BG103");
 
-        System.out.println("Unique Bogie IDs:");
+        System.out.println("Unique main.Bogie IDs:");
         System.out.println(bogieIDs);
 
         // UC4 Ordered Train Consist
@@ -65,14 +67,14 @@ public class TrainConsistApp {
         System.out.println("Train formation (insertion order preserved):");
         System.out.println(formation);
 
-        // UC6 Bogie capacity mapping
+        // UC6 main.Bogie capacity mapping
         HashMap<String,Integer> bogieCapacity = new HashMap<>();
 
         bogieCapacity.put("Sleeper",72);
         bogieCapacity.put("AC Chair",54);
         bogieCapacity.put("First Class",24);
 
-        System.out.println("Bogie capacity details:");
+        System.out.println("main.Bogie capacity details:");
 
         for(Map.Entry<String,Integer> entry : bogieCapacity.entrySet()){
             System.out.println(entry.getKey()+" -> "+entry.getValue());
